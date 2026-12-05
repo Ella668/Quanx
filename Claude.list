@@ -1,0 +1,50 @@
+# > Claude 主域名
+HOST-SUFFIX,anthropic.com,Claude
+HOST-SUFFIX,anthropic.team,Claude
+HOST-SUFFIX,claude.ai,Claude
+HOST-SUFFIX,claude.app,Claude
+HOST-SUFFIX,claude.com,Claude
+HOST-SUFFIX,claude.md,Claude
+HOST-SUFFIX,claude.new,Claude
+HOST-SUFFIX,claude.dev,Claude
+HOST-SUFFIX,claude.site,Claude
+HOST-SUFFIX,clau.de,Claude
+HOST-SUFFIX,claudeusercontent.com,Claude
+HOST-SUFFIX,claudemcpclient.com,Claude
+HOST-SUFFIX,claudemcpcontent.com,Claude
+HOST-SUFFIX,claudeacademy.com,Claude
+HOST-SUFFIX,claudepages.dev,Claude
+HOST-SUFFIX,claudestudio.com,Claude
+HOST-SUFFIX,chatbotclaude.com,Claude
+
+# Ant新域名
+HOST-SUFFIX,ant.dev,Claude
+HOST-SUFFIX,antspace.dev,Claude
+
+# Anthropic 网页端与账号风控/反欺诈/验证关联域名
+HOST-SUFFIX,siftscience.com,Claude
+HOST-SUFFIX,statsig.com,Claude
+HOST-SUFFIX,statsigapi.net,Claude
+HOST-SUFFIX,featureassets.org,Claude
+HOST-SUFFIX,prodregistryv2.org,Claude
+HOST,cdn.usefathom.com,Claude
+HOST-SUFFIX,usefathom.com,Claude
+HOST-SUFFIX,intercom.io,Claude
+HOST-SUFFIX,intercomcdn.com,Claude
+HOST-SUFFIX,stripe.com,Claude
+HOST-SUFFIX,stripe.network,Claude
+HOST-SUFFIX,fcmtoken.googleapis.com,Claude
+HOST,challenges.cloudflare.com,Claude
+HOST,http-intake.logs.us5.datadoghq.com,Claude
+
+# Claude Code CLI 内置遥测与 Feature Flags 域名
+HOST-SUFFIX,datadoghq.com,Claude
+HOST-SUFFIX,growthbook.io,Claude
+HOST-SUFFIX,ingest.us.sentry.io,Claude
+HOST-SUFFIX,sentry.io,Claude
+
+# IP
+IP-CIDR,34.8.0.0/16,Claude
+
+# Keyword
+HOST-KEYWORD,claude,Claude

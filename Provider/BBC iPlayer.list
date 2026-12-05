@@ -1,0 +1,22 @@
+# > BBC iPlayer
+HOST,aod-pod-uk-live.akamaized.net,BBC iPlayer
+HOST,as-dash-uk-live.akamaized.net,BBC iPlayer
+HOST,as-hls-uk-live.akamaized.net,BBC iPlayer
+HOST-SUFFIX,bbc.co,BBC iPlayer
+HOST-SUFFIX,bbc.co.uk,BBC iPlayer
+HOST-SUFFIX,bbc.com,BBC iPlayer
+HOST-SUFFIX,bbcfmt.hs.llnwd.net,BBC iPlayer
+HOST-SUFFIX,bbcfmt.s.llnwi.net,BBC iPlayer
+HOST-SUFFIX,bbci.co,BBC iPlayer
+HOST-SUFFIX,bbci.co.uk,BBC iPlayer
+HOST-SUFFIX,bidi.net.uk,BBC iPlayer
+HOST,ve-dash-uk-live.akamaized.net,BBC iPlayer
+HOST,ve-uhd-push-uk-live.akamaized.net,BBC iPlayer
+HOST,vod-dash-uk-live.akamaized.net,BBC iPlayer
+HOST,vod-hls-uk-live.akamaized.net,BBC iPlayer
+HOST,vod-sub-uk-live.akamaized.net,BBC iPlayer
+HOST,vod-thumb-uk-live.akamaized.net,BBC iPlayer
+HOST,vs-cmaf-push-uk-live.akamaized.net,BBC iPlayer
+HOST,vs-hls-push-uk-live.akamaized.net,BBC iPlayer
+HOST,vs-hls-pushb-uk-live.akamaized.net,BBC iPlayer
+USER-AGENT,BBCiPlayer*,BBC iPlayer

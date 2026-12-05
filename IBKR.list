@@ -1,0 +1,21 @@
+#  IBKR
+HOST-SUFFIX,interactivebrokers.com,proxy
+HOST-SUFFIX,ibkr.com,proxy
+HOST-SUFFIX,ibllc.com,proxy
+HOST,api.ibkr.com,proxy
+HOST-SUFFIX,ibkr.info,proxy
+HOST-SUFFIX,ibkrcampus.com,proxy
+HOST-SUFFIX,interactivebrokers.github.io,proxy
+
+#  Schwab
+HOST-SUFFIX,schwab.com,proxy
+HOST-SUFFIX,schwabcdn.com,proxy
+HOST-SUFFIX,thinkorswim.com,proxy
+HOST-SUFFIX,tdameritrade.com,proxy
+HOST-SUFFIX,ameritrade.com,proxy
+HOST-SUFFIX,api.schwabapi.com,proxy
+HOST-SUFFIX,schwabcontent.com,proxy
+HOST-SUFFIX,aboutschwab.com,proxy
+HOST-SUFFIX,schwabassetmanagement.com,proxy
+HOST-SUFFIX,tos.mx,proxy
+HOST-SUFFIX,developer.schwab.com,proxy

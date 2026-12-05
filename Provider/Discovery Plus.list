@@ -1,0 +1,9 @@
+# > Discovery Plus
+HOST-SUFFIX,disco-api.com,Discovery Plus
+HOST-SUFFIX,discoveryplus.com,Discovery Plus
+HOST-SUFFIX,fwmrm.net,Discovery Plus
+HOST-SUFFIX,getblueshift.com,Discovery Plus
+HOST-SUFFIX,litix.io,Discovery Plus
+HOST-SUFFIX,mobile-collector.newrelic.com,Discovery Plus
+HOST-SUFFIX,uplynk.com,Discovery Plus
+USER-AGENT,DPlus*,Discovery Plus

@@ -1,21 +1,32 @@
-# > Chart
-HOST-SUFFIX,tradingview.com,HongKong
-HOST-SUFFIX,app-measurement.com,HongKong
-HOST-SUFFIX,walletconnect.com,HongKong
-HOST-SUFFIX,gmgn.ai,HongKong
-HOST-SUFFIX,axiom.trade,HongKong
-HOST-SUFFIX,ave.ai,HongKong
-HOST-SUFFIX,aicoin.com,HongKong
-HOST-SUFFIX,dexscreener.com,HongKong
-HOST-SUFFIX,hidex.ai,HongKong
-DOMAIN-SUFFIX,hidex.pro,HongKong
-HOST-SUFFIX,app.insightx.network,HongKong
-HOST-SUFFIX,clubsim.com,HongKong
-HOST-SUFFIX,hyperliquid.xyz,HongKong
+# 香港hk结尾
 HOST-SUFFIX,com.hk,HongKong
-HOST-SUFFIX,botvsing.com,HongKong
+HOST-SUFFIX,boccc.com,HongKong
+HOST-SUFFIX,bochk.com,HongKong
+HOST-SUFFIX,hsbc.com.hk,HongKong
+
+# 香港证券
+HOST-SUFFIX,itiger.com,HongKong
+HOST-SUFFIX,itigerup.com,HongKong
+HOST-SUFFIX,itigergrowtha.com,HongKong
+HOST-SUFFIX,tigerfintech.com,HongKong
+HOST-SUFFIX,tigersecurities.com,HongKong
 HOST-SUFFIX,moomoo.com,HongKong
 HOST-SUFFIX,futunn.com,HongKong
 HOST-SUFFIX,tyys2.com,HongKong
-HOST-SUFFIX,axiomtrading.sfo3.cdn.digitalocean.com,HongKong
-HOST-SUFFIX,finviz.com,HongKong
+
+# 一些应用
+HOST-SUFFIX,helius.dev,HongKong
+HOST-SUFFIX,helius.xyz,HongKong
+HOST-SUFFIX,faster100x.com,HongKong
+HOST-SUFFIX,trojanonsolana.com,HongKong
+HOST-SUFFIX,mobyscreener.com,HongKong
+HOST-SUFFIX,substack.com,HongKong
+HOST-SUFFIX,believe.com,HongKong
+HOST-SUFFIX,follow.is,HongKong
+HOST-SUFFIX,bonjour.bio,HongKong
+HOST-SUFFIX,polygon-rpc.com,HongKong
+HOST-SUFFIX,polymarket.com,HongKong
+HOST-SUFFIX,wall-street-skill,HongKong
+
+# U卡
+HOST-SUFFIX,ether.fi,HongKong

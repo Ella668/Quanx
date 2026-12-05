@@ -1,0 +1,114 @@
+# > Augment
+HOST-SUFFIX,augment.com,AI suite
+HOST-SUFFIX,augmentcode.com,AI suite
+
+# > ChatGPT
+HOST-SUFFIX,ai.com,AI suite
+HOST-SUFFIX,chatgpt.com,AI suite
+HOST-SUFFIX,openai.com,AI suite
+HOST-SUFFIX,pay.openai.com,AI suite
+HOST-SUFFIX,chat.openai.com,AI suite
+HOST-SUFFIX,challenges.cloudflare.com,AI suite
+HOST-SUFFIX,auth0.com,AI suite
+HOST-SUFFIX,auth0.openai.com,AI suite
+HOST-SUFFIX,platform.openai.com,AI suite
+
+# > Chat GPT API & CDN
+HOST,chat.openai.com.cdn.cloudflare.net,AI suite
+HOST,openaiapi-site.azureedge.net,AI suite
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI suite
+HOST,openaicomproductionae4b.blob.core.windows.net,AI suite
+HOST,production-openaicom-storage.azureedge.net,AI suite
+
+HOST-SUFFIX,cdn.oaistatic.com,AI suite
+HOST-SUFFIX,oaiusercontent.com,AI suite
+
+HOST,o33249.ingest.sentry.io,AI suite
+
+
+# > Cloudflare AI Gateway
+HOST,gateway.ai.cloudflare.com,AI suite
+
+# > DIA
+HOST-SUFFIX,diabrowser.engineering,AI suite
+
+# > Windsurf
+HOST-SUFFIX,windsurf.com,AI suite
+HOST-SUFFIX,codeium.com,AI suite
+HOST-SUFFIX,codeiumdata.com,AI suite
+
+# > Copilot
+HOST-SUFFIX,githubcopilot.com,AI suite
+HOST-SUFFIX,microsoftonline.com,AI suite
+HOST,copilot.microsoft.com,AI suite
+
+# > Cursor
+HOST-SUFFIX,cursor.sh,AI suite
+
+# > Dify.AI
+HOST-SUFFIX,dify.ai,AI suite
+
+# > GitHub Copilot
+HOST,api.github.com,AI suite
+
+# > Google Gemini
+HOST-SUFFIX,apis.google.com,AI suite
+HOST-SUFFIX,bard.google.com,AI suite
+HOST-SUFFIX,gemini.google.com,AI suite
+
+# > Google DeepMind
+HOST-SUFFIX,deepmind.com,AI suite
+HOST-SUFFIX,deepmind.google,AI suite
+
+# > Google Generative Language API
+HOST-SUFFIX,generativelanguage.googleapis.com,AI suite
+HOST-SUFFIX,geller-pa.googleapis.com,AI suite
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI suite
+
+# > Google AI Studio
+HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com,AI suite
+HOST-SUFFIX,aistudio.google.com,AI suite
+HOST-SUFFIX,makersuite.google.com,AI suite
+HOST-SUFFIX,generativeai.google,AI suite
+HOST,ai.google.dev,AI suite
+HOST,alkalicore-pa.clients6.google.com,AI suite
+HOST,waa-pa.clients6.google.com,AI suite
+
+# > Google NotebookLM
+HOST-SUFFIX,notebooklm.google,AI suite
+HOST-SUFFIX,notebooklm.google.com,AI suite
+
+# > Grok
+HOST-SUFFIX,x.ai,AI suite
+HOST-SUFFIX,grok.com,AI suite
+
+# > Groq
+HOST-SUFFIX,groq.com,AI suite
+
+# > Jasper
+HOST-SUFFIX,clipdrop.co,AI suite
+HOST-SUFFIX,jasper.ai,AI suite
+
+# > OpenArt
+HOST-SUFFIX,openart.ai,AI suite
+
+# > OpenRouter
+HOST-SUFFIX,openrouter.ai,AI suite
+
+# > Perplexity AI
+HOST-SUFFIX,perplexity.ai,AI suite
+
+# > POE
+HOST-SUFFIX,poe.com,AI suite
+
+# > Siri
+HOST,apple-relay.apple.com,AI suite
+HOST,apple-relay.cloudflare.com,AI suite
+HOST,guzzoni.smoot.apple.com,AI suite
+
+# > Sora
+HOST-SUFFIX,sora.com,AI suite
+HOST,sora-cdn.oaistatic.com,AI suite
+
+# > Zed
+HOST-SUFFIX,zed.dev,AI suite

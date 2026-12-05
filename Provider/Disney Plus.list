@@ -1,0 +1,14 @@
+# > Disney Plus
+HOST,authorization.go.com,Disney Plus
+HOST,disney.content.edge.bamgrid.com,Disney Plus
+HOST,disney.playback.edge.bamgrid.com,Disney Plus
+HOST,login.disney.com,Disney Plus
+HOST-SUFFIX,cdn.registerdisney.go.com,Disney Plus
+HOST-SUFFIX,disney-plus.net,Disney Plus
+HOST-SUFFIX,disney.api.edge.bamgrid.com,Disney Plus
+HOST-SUFFIX,disney.connections.edge.bamgrid.com,Disney Plus
+HOST-SUFFIX,disneynow.com,Disney Plus
+HOST-SUFFIX,disneyplus.com,Disney Plus
+HOST-SUFFIX,disneystreaming.com,Disney Plus
+HOST-SUFFIX,dssott.com,Disney Plus
+USER-AGENT,Disney*,Disney Plus

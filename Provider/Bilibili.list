@@ -1,0 +1,15 @@
+# > Bilibili
+HOST-SUFFIX,acg.tv,Bilibili
+HOST-SUFFIX,acgvideo.com,Bilibili
+HOST-SUFFIX,b23.tv,Bilibili
+HOST-SUFFIX,biliapi.com,Bilibili
+HOST-SUFFIX,biliapi.net,Bilibili
+HOST-SUFFIX,bilibili.com,Bilibili
+HOST-SUFFIX,bilibili.tv,Bilibili
+HOST-SUFFIX,bilivideo.com,Bilibili
+HOST-SUFFIX,hdslb.com,Bilibili
+HOST,upos-hz-mirrorakam.akamaized.net,Bilibili
+USER-AGENT,bili*,Bilibili
+
+# > Bilibili Hong Kong, Macau and Taiwan
+USER-AGENT,bili-inter*,Bilibili

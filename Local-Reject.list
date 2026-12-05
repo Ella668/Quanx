@@ -1,0 +1,10 @@
+# 1. 阻断 WebRTC STUN / TURN 打洞（防止 UDP 暴露真实 IP 或跨节点 IP）
+# ==========================================
+HOST-KEYWORD,stun,reject
+HOST-SUFFIX,stun.l.google.com,reject
+HOST-SUFFIX,stun.cloudflare.com,reject
+# [Unsupported in QuanX] DEST-PORT,3478,REJECT,protocol=UDP
+# [Unsupported in QuanX] DEST-PORT,5349,REJECT,protocol=UDP
+# [Unsupported in QuanX] PORT-RANGE,19302,19309,REJECT,protocol=UDP
+HOST-SUFFIX,play.googleapis.com,reject
+HOST-SUFFIX,dsh-otel-collector.deepseeksvc.com,reject

@@ -1,39 +1,6 @@
 # CEFI
 HOST-SUFFIX,aex.com,Cryptocurrency
 HOST-SUFFIX,bibox.com,Cryptocurrency
-HOST-SUFFIX,binance.cc,Cryptocurrency
-HOST-SUFFIX,binance.com,Cryptocurrency
-HOST-SUFFIX,binance.info,Cryptocurrency
-HOST-SUFFIX,binance.cloud,Cryptocurrency
-HOST-SUFFIX,bntrace.com,Cryptocurrency
-HOST-SUFFIX,binancefuture.com,Cryptocurrency
-HOST-SUFFIX,bnappzh.com,Cryptocurrency
-HOST-SUFFIX,bnbstatic.com,Cryptocurrency
-HOST-SUFFIX,binance.im,Cryptocurrency
-HOST-SUFFIX,binance.me,Cryptocurrency
-HOST-SUFFIX,binance.charity,Cryptocurrency
-HOST-SUFFIX,binance.co,Cryptocurrency
-HOST-SUFFIX,binance.net,Cryptocurrency
-HOST-SUFFIX,binance.org,Cryptocurrency
-HOST-SUFFIX,binance.us,Cryptocurrency
-HOST-SUFFIX,binance.vision,Cryptocurrency
-HOST-SUFFIX,binanceapi.com,Cryptocurrency
-HOST-SUFFIX,binancecnt.com,Cryptocurrency
-HOST-SUFFIX,binancezh.be,Cryptocurrency
-HOST-SUFFIX,binancezh.biz,Cryptocurrency
-HOST-SUFFIX,binancezh.cc,Cryptocurrency
-HOST-SUFFIX,binancezh.co,Cryptocurrency
-HOST-SUFFIX,binancezh.com,Cryptocurrency
-HOST-SUFFIX,binancezh.info,Cryptocurrency
-HOST-SUFFIX,binancezh.ink,Cryptocurrency
-HOST-SUFFIX,binancezh.kim,Cryptocurrency
-HOST-SUFFIX,binancezh.link,Cryptocurrency
-HOST-SUFFIX,binancezh.live,Cryptocurrency
-HOST-SUFFIX,binancezh.mobi,Cryptocurrency
-HOST-SUFFIX,binancezh.net,Cryptocurrency
-HOST-SUFFIX,binancezh.pro,Cryptocurrency
-HOST-SUFFIX,binancezh.sh,Cryptocurrency
-HOST-SUFFIX,binancezh.top,Cryptocurrency
 HOST-SUFFIX,bitcointalk.org,Cryptocurrency
 HOST-SUFFIX,bitfinex.com,Cryptocurrency
 HOST-SUFFIX,bitmex.com,Cryptocurrency
@@ -66,7 +33,9 @@ HOST-SUFFIX,xcoinsystem.com,Cryptocurrency
 HOST-SUFFIX,bitget.com,Cryptocurrency
 HOST-SUFFIX,9ibp.com,Cryptocurrency
 HOST-SUFFIX,okx.com,Cryptocurrency
-
+HOST-SUFFIX,okx.cap,Cryptocurrency
+HOST-SUFFIX,bybit.com,Cryptocurrency
+HOST-SUFFIX,bybit-aws.com,Cryptocurrency
 
 # Defi
 HOST-SUFFIX,mdex.com,Cryptocurrency
@@ -90,7 +59,6 @@ HOST-SUFFIX,tronlink.org,Cryptocurrency
 HOST-SUFFIX,hbwalletapi.net,Cryptocurrency
 HOST-SUFFIX,quickwallet.io,Cryptocurrency
 HOST-SUFFIX,metamask.io,Cryptocurrency
-HOST-SUFFIX,mokexapp.io,Cryptocurrency
 
 # Miner
 HOST-SUFFIX,unmineable.com,Cryptocurrency
@@ -102,7 +70,6 @@ HOST-SUFFIX,tronalliance.com,Cryptocurrency
 HOST-SUFFIX,tronalliance.cc,Cryptocurrency
 HOST-SUFFIX,trongrid.io,Cryptocurrency
 HOST-SUFFIX,infura.io,Cryptocurrency
-HOST-SUFFIX,binance.org,Cryptocurrency
 HOST-SUFFIX,http-mainnet-node.huobichain.com,Cryptocurrency
 
 # Dapp
@@ -125,7 +92,7 @@ HOST-SUFFIX,coin98.services,Cryptocurrency
 HOST-SUFFIX,coin98.com,Cryptocurrency
 HOST-SUFFIX,onesignal.com,Cryptocurrency
 HOST-SUFFIX,genesysgo.net,Cryptocurrency
-HOST-SUFFIX,dappback.com,Cryptocurrency 
+HOST-SUFFIX,dappback.com,Cryptocurrency
 HOST-SUFFIX,galxe.com,Cryptocurrency
 HOST-SUFFIX,quest3.xyz,Cryptocurrency
 HOST-SUFFIX,pyme.id,Cryptocurrency

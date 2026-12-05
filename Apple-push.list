@@ -1,0 +1,4 @@
+HOST-SUFFIX,push.apple.com,Apple-push
+HOST-SUFFIX,gateway.push.apple.com,Apple-push
+HOST-SUFFIX,api.push.apple.com,Apple-push
+HOST-SUFFIX,sandbox.push.apple.com,Apple-push

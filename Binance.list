@@ -1,22 +1,21 @@
 # CEFI
+HOST-SUFFIX,binance.app,Binance
 HOST-SUFFIX,binance.cc,Binance
-HOST-SUFFIX,binance.com,Binance
-HOST-SUFFIX,binance.info,Binance
-HOST-SUFFIX,binance.cloud,Binance
-HOST-SUFFIX,bntrace.com,Binance
-HOST-SUFFIX,binancefuture.com,Binance
-HOST-SUFFIX,bnappzh.com,Binance
-HOST-SUFFIX,bnbstatic.com,Binance
-HOST-SUFFIX,binance.im,Binance
-HOST-SUFFIX,binance.me,Binance
 HOST-SUFFIX,binance.charity,Binance
+HOST-SUFFIX,binance.click,Binance
+HOST-SUFFIX,binance.cloud,Binance
 HOST-SUFFIX,binance.co,Binance
+HOST-SUFFIX,binance.com,Binance
+HOST-SUFFIX,binance.im,Binance
+HOST-SUFFIX,binance.info,Binance
+HOST-SUFFIX,binance.me,Binance
 HOST-SUFFIX,binance.net,Binance
 HOST-SUFFIX,binance.org,Binance
 HOST-SUFFIX,binance.us,Binance
 HOST-SUFFIX,binance.vision,Binance
 HOST-SUFFIX,binanceapi.com,Binance
 HOST-SUFFIX,binancecnt.com,Binance
+HOST-SUFFIX,binancefuture.com,Binance
 HOST-SUFFIX,binancezh.be,Binance
 HOST-SUFFIX,binancezh.biz,Binance
 HOST-SUFFIX,binancezh.cc,Binance
@@ -32,10 +31,27 @@ HOST-SUFFIX,binancezh.net,Binance
 HOST-SUFFIX,binancezh.pro,Binance
 HOST-SUFFIX,binancezh.sh,Binance
 HOST-SUFFIX,binancezh.top,Binance
-
+HOST-SUFFIX,bnappzh.co,Binance
+HOST-SUFFIX,bnappzh.com,Binance
+HOST-SUFFIX,bnappzh.mobi,Binance
+HOST-SUFFIX,bnbstatic.com,Binance
+HOST-SUFFIX,bnbzh.ac,Binance
+HOST-SUFFIX,bntrace.com,Binance
+HOST-SUFFIX,saasexch.cc,Binance
+HOST-SUFFIX,saasexch.co,Binance
+HOST-SUFFIX,saasexch.com,Binance
+HOST-SUFFIX,saasexch.info,Binance
+HOST-SUFFIX,bsappapi.cc,Binance
 
 # Wallet
 HOST-SUFFIX,mokexapp.io,Binance
+HOST-SUFFIX,mokexapp.tv,Binance
 
 # Chain
-HOST-SUFFIX,binance.org,Binance
+HOST-SUFFIX,bnbchain.org,Binance
+
+# IP
+# IP-CIDR,39.96.16.38/32,Binance,no-resolve
+# IP-CIDR,8.133.231.173/32,Binance,no-resolve
+# IP-CIDR,47.106.171.207/32,Binance,no-resolve
+# IP-CIDR,120.24.233.110/32,Binance,no-resolve

@@ -1,0 +1,162 @@
+# > Apple CDN
+HOST,aod.itunes.apple.com,Special
+HOST,appldnld.apple.com,Special
+HOST,apptrailers.itunes.apple.com,Special
+HOST,gs-loc-cn.apple.com,Special
+HOST,iosapps.itunes.apple.com,Special
+HOST,music.apple.com,Special
+HOST,mvod.itunes.apple.com,Special
+HOST,osxapps.itunes.apple.com,Special
+HOST,supportdownload.apple.com,Special
+HOST,swcdn.apple.com,Special
+HOST,updates-http.cdn-apple.com,Special
+# [Unsupported in QuanX] PROCESS-NAME,storedownloadd
+USER-AGENT,com.apple.appstored*,Special
+
+# > Apple Developer
+HOST-SUFFIX,appstoreconnect.apple.com,Special
+HOST,contentdelivery.itunes.apple.com,Special
+HOST-SUFFIX,itunesconnect.apple.com,Special
+
+# > Apple Maps and Search
+HOST,api.smoot.apple.cn,Special
+HOST-SUFFIX,cn-ssl.ls.apple.com,Special
+HOST-SUFFIX,cn.ls.apple.com,Special
+HOST-SUFFIX,gspe19-cn-ssl.ls.apple.com,Special
+
+# > Download
+# [Unsupported in QuanX] PROCESS-NAME,aria2c
+# [Unsupported in QuanX] PROCESS-NAME,fdm
+# [Unsupported in QuanX] PROCESS-NAME,Folx
+# [Unsupported in QuanX] PROCESS-NAME,NetTransport
+# [Unsupported in QuanX] PROCESS-NAME,qbittorrent
+# [Unsupported in QuanX] PROCESS-NAME,qbittorrent-nox
+# [Unsupported in QuanX] PROCESS-NAME,Thunder
+# [Unsupported in QuanX] PROCESS-NAME,Transmission
+# [Unsupported in QuanX] PROCESS-NAME,uTorrent
+# [Unsupported in QuanX] PROCESS-NAME,WebTorrent
+# [Unsupported in QuanX] PROCESS-NAME,WebTorrent Helper
+
+# > Duet
+USER-AGENT,duet*,Special
+
+# > Epic Games
+HOST,ol.epicgames.com,Special
+
+# > Google
+HOST-SUFFIX,dl.google.com,Special
+HOST,safebrowsing.googleapis.com,Special
+
+# > Hong Kong Banks
+HOST-SUFFIX,alipay.hk,Special
+HOST-SUFFIX,alipayhk.com,Special
+HOST-SUFFIX,antbank.hk,Special
+HOST-SUFFIX,bank.za.group,Special
+HOST-SUFFIX,citibank.com.hk,Special
+HOST-SUFFIX,hangseng.com,Special
+HOST-SUFFIX,hangseng.com.hk,Special
+HOST-SUFFIX,hsbc.com.hk,Special
+HOST-SUFFIX,hsbc.hk,Special
+HOST-SUFFIX,standardchartered.com.hk,Special
+HOST-SUFFIX,zabank.com,Special
+
+# > Microsoft
+HOST-SUFFIX,msftconnecttest.com,Special
+USER-AGENT,Microsoft%20Remote%20Desktop*,Special
+
+# > Passkey
+HOST-SUFFIX,auth.com,Special
+
+# > PlayStation
+HOST-SUFFIX,dl.playstation.net,Special
+
+# > Private Tracker
+HOST-SUFFIX,audiences.me,Special
+HOST-SUFFIX,awesome-hd.me,Special
+HOST-SUFFIX,broadcasthe.net,Special
+HOST-SUFFIX,chdbits.co,Special
+HOST-SUFFIX,classix-unlimited.co.uk,Special
+HOST-SUFFIX,dmhy.best,Special
+HOST-SUFFIX,empornium.me,Special
+HOST-SUFFIX,gazellegames.net,Special
+HOST-SUFFIX,hdchina.org,Special
+HOST-SUFFIX,hdsky.me,Special
+HOST-SUFFIX,icetorrent.org,Special
+HOST-SUFFIX,jpopsuki.eu,Special
+HOST-SUFFIX,keepfrds.com,Special
+HOST-SUFFIX,m-team.cc,Special
+HOST-SUFFIX,madsrevolution.net,Special
+HOST-SUFFIX,nanyangpt.com,Special
+HOST-SUFFIX,ncore.cc,Special
+HOST-SUFFIX,open.cd,Special
+HOST-SUFFIX,ourbits.club,Special
+HOST-SUFFIX,passthepopcorn.me,Special
+HOST-SUFFIX,privatehd.to,Special
+HOST-SUFFIX,redacted.ch,Special
+HOST-SUFFIX,sandai.net,Special
+HOST-SUFFIX,springsunday.net,Special
+HOST-SUFFIX,tjupt.org,Special
+HOST-SUFFIX,totheglory.im,Special
+
+# > Proxy plugin
+# [Unsupported in QuanX] PROCESS-NAME,ss-local
+# [Unsupported in QuanX] PROCESS-NAME,v2ray
+
+# > Steam
+HOST,cm.steampowered.com,Special
+HOST,csgo.wmsj.cn,Special
+HOST,dl.steam.clngaa.com,Special
+HOST,dl.steam.ksyna.com,Special
+HOST,dota2.wmsj.cn,Special
+HOST,gstore.val.manlaxy.com,Special
+HOST,st.dl.bscstorage.net,Special
+HOST,st.dl.eccdnx.com,Special
+HOST,st.dl.pinyuncloud.com,Special
+HOST,steambroadcast.akamaized.net,Special
+HOST,steamcdn-a.akamaihd.net,Special
+HOST-SUFFIX,steamchina.com,Special
+HOST,steamcommunity-a.akamaihd.net,Special
+HOST-SUFFIX,steamcontent.com,Special
+HOST,steampipe.steamcontent.tnkjmec.com,Special
+HOST,steampowered.com.8686c.com,Special
+HOST-SUFFIX,steamserver.net,Special
+HOST,steamstatic.com.8686c.com,Special
+HOST,steamstore-a.akamaihd.net,Special
+HOST,steamusercontent-a.akamaihd.net,Special
+HOST,steamuserimages-a.akamaihd.net,Special
+HOST,wmsjsteam.com,Special
+USER-AGENT,Steam*,Special
+
+# > Tailscale
+# [Unsupported in QuanX] PROCESS-NAME,tailscaled
+# [Unsupported in QuanX] PROCESS-NAME,tailscaled.exe
+HOST-SUFFIX,ts.net,Special
+IP-CIDR,100.64.0.0/10,Special
+
+# > Tesla
+HOST-SUFFIX,solarcity.com,Special
+HOST,tesla-cdn.thron.cn,Special
+HOST,tesla-cdn.thron.com,Special
+HOST-SUFFIX,tesla.cn,Special
+HOST-SUFFIX,tesla.com,Special
+HOST-SUFFIX,tesla.com.cn,Special
+HOST-SUFFIX,teslamotors.cn,Special
+HOST-SUFFIX,teslamotors.com,Special
+HOST-SUFFIX,teslamotors.com.cn,Special
+HOST-SUFFIX,ts.la,Special
+
+# > UBI
+HOST,uplaypc-s-ubisoft.cdn.ubi.com,Special
+
+# > UUBooster
+# [Unsupported in QuanX] PROCESS-NAME,UUBooster
+
+# > WiFi Calling
+HOST-SUFFIX,3gppnetwork.org,Special
+
+# > WiFiman
+HOST-SUFFIX,app-measurement.com,Special
+
+# > Xunlei
+HOST-SUFFIX,xunlei.com,Special
+USER-AGENT,%E8%BF%85%E9%9B%B7,Special

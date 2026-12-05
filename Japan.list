@@ -1,0 +1,22 @@
+# 预测市场
+HOST-SUFFIX,kalshi.com,Japan
+HOST-SUFFIX,kalshi-public-docs.s3.amazonaws,Japan
+HOST-KEYWORD,kalshi,Japan
+HOST-KEYWORD,opinion.trade,Japan
+
+# 社媒
+# Twitter(X)
+HOST-SUFFIX,x.com,Japan
+HOST-SUFFIX,twitter.com,Japan
+HOST-SUFFIX,ads-twitter.com,Japan
+HOST-SUFFIX,t.co,Japan
+HOST-SUFFIX,twimg.co,Japan
+HOST-SUFFIX,twimg.com,Japan
+HOST-SUFFIX,twittr.com,Japan
+HOST-SUFFIX,twitpic.com,Japan
+HOST-SUFFIX,twitter.jp,Japan
+HOST-SUFFIX,vine.co,Japan
+
+# 区块链
+HOST-SUFFIX,ondo.finance,Japan
+HOST-SUFFIX,dune.com,Japan

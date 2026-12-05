@@ -1,0 +1,12 @@
+# > LAN
+# No no-resolve: domains whose records point at these ranges must match here.
+HOST-SUFFIX,local,Lan
+IP-CIDR,10.0.0.0/8,Lan
+IP-CIDR,100.64.0.0/10,Lan
+IP-CIDR,127.0.0.0/8,Lan
+IP-CIDR,172.16.0.0/12,Lan
+IP-CIDR,192.168.0.0/16,Lan
+IP6-CIDR,::1/128,Lan
+IP6-CIDR,fc00::/7,Lan
+IP6-CIDR,fe80::/10,Lan
+IP-CIDR,192.168.50.1/32,direct

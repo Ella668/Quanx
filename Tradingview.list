@@ -1,0 +1,14 @@
+# > Chart
+HOST-SUFFIX,tradingview.com,Trading
+HOST-SUFFIX,tradingview-widget.com,Trading
+HOST-SUFFIX,tradingview-stat.com,Trading
+
+# Dexscreener
+HOST-SUFFIX,dexscreener.com,Trading
+
+# Finviz 美股
+HOST-SUFFIX,finviz.com,Trading
+
+# Openmarket
+HOST-SUFFIX,openmarket.xyz,Trading
+HOST-SUFFIX,kiyotaka.ai,Trading

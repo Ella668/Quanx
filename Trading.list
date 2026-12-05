@@ -1,0 +1,28 @@
+# Hyperliquid
+HOST-SUFFIX,hyperliquid.xyz,Trading
+HOST-SUFFIX,hyperliquid.statuspage.io,Trading
+HOST-KEYWORD,hyperliquid,Trading
+
+# Trade
+HOST-SUFFIX,gmgn.ai,Trading
+HOST-SUFFIX,ave.ai,Trading
+HOST-SUFFIX,aicoin.com,Trading
+HOST-SUFFIX,app-measurement.com,Trading
+HOST-SUFFIX,walletconnect.com,Trading
+HOST-SUFFIX,hidex.ai,Trading
+HOST-SUFFIX,hidex.pro,Trading
+HOST-SUFFIX,app.insightx.network,Trading
+HOST-SUFFIX,clubsim.com,Trading
+HOST-SUFFIX,botvsing.com,Trading
+HOST-SUFFIX,logearn.com,Trading
+HOST-SUFFIX,coinglass.com,Trading
+HOST-SUFFIX,coinglasscdn.com,Trading
+HOST-SUFFIX,axiom.trade,Trading
+HOST-SUFFIX,axiomtrading.sfo3.cdn.digitalocean.com,Trading
+
+# Other
+HOST-SUFFIX,app.sky.money,Trading
+
+# Option
+HOST-SUFFIX,deribit.com,Trading
+HOST-SUFFIX,tibired.com,Trading
